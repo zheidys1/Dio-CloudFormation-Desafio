@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Stack de Exemplo da DIO - Cria um Bucket S3 Simples
+
+Resources:
+  # O nome lógico do seu recurso (você escolhe, use letras sem espaço)
+  MeuBucketDio:
+    # O tipo de recurso AWS que você quer criar
+    Type: AWS::S3::Bucket
+    # Propriedades específicas desse recurso (neste caso, o S3)
+    Properties:
+      # Nome do Bucket. ATENÇÃO: Nomes de Buckets devem ser ÚNICOS globalmente na AWS!
+      # Sugestão: adicione seu nome ou iniciais e a data atual para garantir a unicidade.
+      BucketName: 'bucket-cfn-seu-nome-hoje' 
+      AccessControl: Private
+      Tags:
+        - Key: Projeto
+          Value: DIO-CloudFormation
